@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 
 export default function Home() {
   return (
@@ -58,6 +60,10 @@ export default function Home() {
           >
             Documentation
           </a>
+        </div>
+        <div>
+          <Button>Click me</Button>
+          <Input placeholder="Enter text" />
         </div>
       </main>
     </div>
